@@ -1,0 +1,18 @@
+{
+  "name": "My Life Hub \u2014 Planner, Books & Hevy",
+  "short_name": "Life Hub",
+  "description": "Unified dark-mode PWA for ADHD Launchpad planning, The Quiet Shelf book tracker, and Hevy workout analytics.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#062326",
+  "theme_color": "#0B4144",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
